@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" href="./assets/img/q.png" type="image/icon" sizes="16x16"/>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" 
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="./jquery-ui-1.13.2/jquery-ui.min.css" type="text/css" />
+    <link rel="stylesheet" href="./lightbox2-2.11.4/dist/css/lightbox.min.css" type="text/css" />
+    <link rel="stylesheet" href="./style.css" />
+    <title>Hotel Mandalay</title>
+</head>
+<body>
+    
+    <!-- Nav Section  -->
+     
+    <header>
+
+        <nav class="navbar navbar-expand-md pt-0 nav_bar"> <!-- fixed-top  -->
+
+            <button type="button" class="navbar-toggler text-end" data-bs-toggle="collapse" data-bs-target="#nav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+
+            <div id="nav" class="navbar-collapse collapse d-md-flex justify-content-center">
+                <ul class="navbar-nav gap-4 fw-semibold text-uppercase p-3 px-5 nav_list_container">
+                    <li class="nav-item d-flex justify-content-center gap-4"><a href="#home" class="nav-link nav_link">Home</a><span class="h3 text-dark">/</span></li>
+                    <li class="nav-item d-flex justify-content-center gap-4"><a href="#room" class="nav-link">Room</a><span class="h3 text-dark">/</span></li>
+                    <li class="nav-item d-flex justify-content-center gap-4"><a href="#facility" class="nav-link">Facilities</a><span class="h3 text-dark">/</span></li>
+                    <li class="nav-item d-flex justify-content-center gap-4"><a href="#restaurant" class="nav-link">Restaurant</a><span class="h3 text-dark">/</span></li>
+                    <li class="nav-item d-flex justify-content-center gap-4"><a href="#about" class="nav-link">About</a></li>
+                </ul>
+            </div>
+
+            <div id="togglebtn" class="ms-auto toggle_btn">
+                <div id="circle" class="circle"></div>
+            </div>
+
+        </nav>
+
+    </header>
+
+    <!-- Nav Section  -->
+
+    <main class="mt-5">
+
+        <div class="text-center mb-3">
+            <img src="./assets/img/nobglogo.png" class="hotel_logo" alt="hotellogo" width="150px"/>
+        </div>
+
+        <div>
+
+            <div class="container d-flex justify-content-center align-items-center flex-wrap gap-2 img_container">
+                
+                <!-- <div class="d-flex flex-wrap justify-content-center">
+                    <img src="./assets/img/building.jpg" class="img-fluid m-2" width="200" height="300" style="object-fit: cover;" alt="building" />
+                    <img src="./assets/img/roomm.jpg" class="img-fluid m-2" width="200" height="300" style="object-fit: cover;" alt="roomm" />
+                    <img src="./assets/img/poolgirl.jpg" class="img-fluid m-2" width="200" height="300" style="object-fit: cover;" alt="poolgirl" />
+                    <img src="./assets/img/bf.jpg" class="img-fluid m-2" width="200" height="300" style="object-fit: cover;" alt="bf" />
+                    <img src="./assets/img/spa.jpg" class="img-fluid m-2" width="200" height="250" style="object-fit: cover;" alt="spa" />
+                </div> -->
+
+                <a href="./assets/img/building.jpg" data-lightbox="building" data-title="building" ><img src="./assets/img/building.jpg" class="img-fluid m-2" width="110" style="object-fit: cover;" alt="building" /></a>
+                <a href="./assets/img/roomm.jpg" data-lightbox="building" data-title="room" ><img src="./assets/img/roomm.jpg" class="img-fluid m-2" width="120" style="object-fit: cover;" alt="roomm" /></a>
+                <a href="./assets/img/poolgirl.jpg" data-lightbox="building" data-title="pool" ><img src="./assets/img/poolgirl.jpg" class="img-fluid m-2" width="200" style="object-fit: cover;" alt="poolgirl" /></a>
+                <a href="./assets/img/bf.jpg" data-lightbox="building" data-title="buffet" ><img src="./assets/img/bf.jpg" class="img-fluid m-2" width="200" style="object-fit: cover;" alt="bf" /></a>
+                <a href="./assets/img/spa.jpg" data-lightbox="building" data-title="spa" ><img src="./assets/img/spa.jpg" class="img-fluid m-2" width="200" style="object-fit: cover;" alt="spa" /></a>
+
+            </div>
+
+            <div class="container row mx-auto mt-3">
+                
+                <p class="col-md-8 text-center text-md-start">A very warmly welcome to Hotel Queen Mandalay, an international 3-stars hotel. Please remember "Hotel Queen is Your Second Home" whenever you arrive in Mandalay. "Have a feeling the 8760 hours excellent service for a year". Conveniently located at the magnificent area of Mandalay City center.</p>
+                <div class="col-md-4 text-center">
+                    <strong>
+                        Myanmar Hotel Award Winner!!!
+                        The Annual World Hotel Awards of 2015
+                        Best 3 Stars Hotel in Myanmar
+                    </strong>
+                    <div class="">
+                        <i class="fas fa-star text-warning"></i>
+                        <i class="fas fa-star text-warning"></i>
+                        <i class="fas fa-star text-warning"></i>
+                        <i class="fas fa-star text-warning"></i>
+                        <i class="fas fa-star text-warning"></i>
+                    </div>
+                </div>
+                
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- Room Section  -->
+    
+    <section id="room_section" class="container mt-5 room_section" >
+
+        <div class="text-center">
+            <h3 class="titles">Rooms</h3>
+        </div>
+
+       <div class="row mt-5">
+
+            <div class="col-lg-6">
+
+                <div class="card room_detail">
+
+                    <div>
+                        <img src="assets/img/superior.jpg" style="object-fit: cover;" class="card-img-top" alt="" />
+                    </div>
+                    <div class="card-body room_content">
+                        <h4 class="card-title fw-bold card_title">Superior Room</h4>
+                        <p><i class="fa-solid fa-hotel me-2"></i>Room size: 187 Square feet</p>
+                        <p><i class="fa-solid fa-layer-group me-2"></i>Parquet for hygiene</p>
+                        <p><i class="fa-solid fa-fire me-2"></i>Hair Dryer</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="col-lg-6 mt-4 mt-lg-0">
+
+                <div class="card room_detail">
+
+                    <div>
+                        <img src="assets/img/deluxe.jpg" style="object-fit: cover;" class="card-img-top" alt="" />
+                    </div>
+                    <div class="card-body room_content">
+                        <h4 class="card-title fw-bold card_title">Deluxe Room</h4>
+                        <p><i class="fa-solid fa-hotel me-2"></i>Room size: 270 Square feet</p>
+                        <p><i class="fa-solid fa-shield me-2"></i>Safey box with personal code</p>
+                        <p><i class="fa-solid fa-layer-group me-2"></i>Parquet for hygiene</p>
+                        <p><i class="fa-solid fa-fire me-2"></i>Hair Dryer</p>
+                    </div>
+
+                </div>
+
+            </div>    
+
+       </div>
+
+       <div class="row mt-3">
+
+            <div class="col-lg-6">
+
+                <div class="card room_detail">
+
+                    <div>
+                        <img src="assets/img/juniorsuite.jpg" style="object-fit: cover;" class="card-img-top" alt="" />
+                    </div>
+                    <div class="card-body room_content">
+                        <h4 class="card-title fw-bold card_title">Junior Suite Room</h4>
+                        <p><i class="fa-solid fa-hotel me-2"></i>Room size: 287 Square feet</p>
+                        <p><i class="fa-solid fa-shield me-2"></i>Safey box with personal code</p>
+                        <p><i class="fa-solid fa-layer-group me-2"></i>Parquet for hygiene</p>
+                        <p><i class="fa-solid fa-fire me-2"></i>Hair Dryer</p>
+                    </div>
+
+                </div>  
+
+            </div>
+
+            <div class="col-lg-6 mt-4 mt-lg-0">
+
+                <div class="card room_detail">
+
+                    <div>
+                        <img src="assets/img/suite.jpg" style="object-fit: cover;" class="card-img-top" alt="" />
+                    </div>
+                    <div class="card-body room_content">
+                        <h4 class="card-title fw-bold card_title">Suite Room</h4>
+                        <p><i class="fa-solid fa-hotel me-2"></i>Room size: 345 Square feet</p>
+                        <p><i class="fa-solid fa-shield me-2"></i>Safey box with personal code</p>
+                        <p><i class="fa-solid fa-layer-group me-2"></i>Parquet for hygiene</p>
+                        <p><i class="fa-solid fa-fire me-2"></i>Hair Dryer</p>
+                    </div>
+
+                </div>          
+
+            </div>
+
+       </div>
+
+       <div class="row mt-3">
+
+            <div class="col-lg-6 mx-auto">
+
+                <div class="card room_detail">
+
+                    <div>
+                        <img src="assets/img/familysuite.jpg" style="object-fit: cover;" class="card-img-top" alt="" />
+                    </div>
+                    <div class="card-body room_content">
+                        <h4 class="card-title fw-bold card_title">Family Suite Room</h4>
+                        <p><i class="fa-solid fa-hotel me-2"></i>Room size: 420 Square feet</p>
+                        <p><i class="fa-solid fa-shield me-2"></i>Safey box with personal code</p>
+                        <p><i class="fa-solid fa-layer-group me-2"></i>Parquet for hygiene</p>
+                        <p><i class="fa-solid fa-fire me-2"></i>Hair Dryer</p>
+                    </div>
+
+                </div>                   
+
+            </div>
+
+       </div>
+
+    </section>
+    
+    <!-- Room Section  -->
+
+
+    <!-- Facility Section  -->
+
+    <section class="mt-5">
+
+        <div class="text-center">
+            <h3 class="titles">Facilities</h3>
+        </div>
+
+        <div class="mt-4 d-flex justify-content-center gap-3 flex-wrap">
+
+            <div class="d-inline-block text-center border border-5 fs-3 px-5 pt-2 facilty_content">
+                <i class="fa fa-wifi"></i>
+                <p class="fw-bold">WiFi</p>
+            </div>
+
+            <div class="d-inline-block text-center border border-5 fs-4 px-2 pt-2 facilty_content">
+                <i class="fa fa-utensils"></i>
+                <p class="fw-bold">Buffet Breakfast</p>
+            </div>
+
+            <div class="d-inline-block text-center border border-5 fs-4 px-2 pt-2 facilty_content">
+                <i class="fa fa-person-swimming"></i>
+                <p class="fw-bold">Swimming Pool</p>
+            </div>
+
+            <div class="d-inline-block text-center border border-5 fs-4 px-2 pt-2 facilty_content">
+                <i class="fa fa-bolt-lightning"></i>
+                <p class="fw-bold">24hr Electricity</p>
+            </div>
+
+            <div class="d-inline-block text-center border border-5 fs-4 px-4 pt-2 facilty_content">
+                <i class="fa fa-fan"></i>
+                <p class="fw-bold">AirCon</p>
+            </div>
+
+            <div class="d-inline-block text-center border border-5 fs-4 px-2 pt-2 facilty_content">
+                <i class="fa fa-shirt"></i>
+                <p class="fw-bold">Laundry & Valet Service</p>
+            </div>
+
+            <div class="d-inline-block text-center border border-5 fs-4 px-2 pt-2 facilty_content">
+                <i class="fa fa-shower"></i>
+                <p class="fw-bold">Hot & Cold Water</p>
+            </div>
+
+            <div class="d-inline-block text-center border border-5 fs-4 px-2 pt-2 facilty_content">
+                <i class="fa fa-user-check"></i>
+                <p class="fw-bold">Guest Aminities</p>
+            </div>
+
+            <div class="d-inline-block text-center border border-5 fs-4 px-2 pt-2 facilty_content">
+                <i class="fa fa-tv"></i>
+                <p class="fw-bold">Smart TV</p>
+            </div>
+
+            <div class="d-inline-block text-center border border-5 fs-4 px-2 pt-2 facilty_content">
+                <i class="fa fa-wheelchair"></i>
+                <p class="fw-bold">Wheel Chair Service</p>
+            </div>
+
+            <div class="d-inline-block text-center border border-5 fs-4 px-2 pt-2 facilty_content">
+                <i class="fa fa-car"></i>
+                <p class="fw-bold">Car Parking Area</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Facility Section  -->
+
+
+    <!-- Reservation Section  -->
+
+    <section class="mt-5 reservation_section">
+
+        <div class="text-center">
+            <h3 class="titles text-light">Reservation</h3>
+        </div>
+
+        <div class="container col-md-6">
+
+            <form class="mt-4">
+
+                <!-- <div>
+                    <label for="fname" class="form-label fw-bold text-light" style="letter-spacing: 1.5px;text-transform: uppercase;">FirstName</label>
+                    <input type="text" class="form-control" name="fname" id="fname" />
+                </div>
+
+                <div>
+                    <label for="lname" class="form-label fw-bold text-light mt-3" style="letter-spacing: 1.5px;text-transform: uppercase;">LastName</label>
+                    <input type="text" class="form-control" name="lname" id="lname" />
+                </div> -->
+
+                <div class="form-floating mb-3">
+                    <input type="text" class="form-control" name="fname" id="fname" placeholder="FirstName" />
+                    <label for="fname" class="form-label" style="letter-spacing: 1.3px;text-transform: uppercase;">First Name</label>
+                </div>
+
+                <div class="form-floating">
+                    <input type="text" class="form-control" name="lname" id="lname" placeholder="LastName" />
+                    <label for="lname" class="form-label" style="letter-spacing: 1.3px;text-transform: uppercase;">Last Name</label>
+                </div>
+
+                <div class="mt-3">
+                    <select class="form-select" id="roomSelect">
+                        <option selected disabled>-- Select Room Type--</option>
+                        <option value="sr">Superior Room</option>
+                        <option value="de">Deluxe Room</option>
+                        <option value="jr">Junior Suite Room</option>
+                        <option value="suit">Suite Room</option>
+                        <option value="fam">Family Suite Room</option>
+                    </select>
+                </div>
+
+                <button class="w-100 btn btn-primary mt-3"><i class="fa fa-file me-2"></i>To The Form</button>
+                <p class="fw-bold text-light text-center mt-3">- O R -</p>
+                <button class="w-100 btn btn-success"><i class="fa fa-phone me-2"></i>Call Hotel</button>
+
+            </form>
+
+        </div>
+
+    </section>
+
+    <!-- Reservation Section  -->
+
+
+    <!-- Meeting Room Section  -->
+
+    <section class="mt-5 p-3 meeting_room_section_container">
+
+        <div class="text-center mb-5">
+            <h3 class="titles">Meeting Room</h3>
+            <p class="container mt-3 fs-5 fw-semibold">Hold that meaningful in our well-equipped boardrooms, configured to your requirements. Our dedicated team of conference service managers are at hand to ensure a pitch-perfect event.</p>
+        </div>
+
+        <div class="container mx-auto row">
+
+            <div class="col-md-6 meeting_room_one">
+                <img src="./assets/img/setting10.JPG" style="object-fit: cover;" width="100%" height="100%" alt="setting10" />
+            </div>
+
+            <div class="col-md-6 mt-md-0 mt-3 meeting_room_two">
+                <img src="./assets/img/setting11.JPG" style="object-fit: cover;" width="100%" height="100%" alt="" />
+            </div>
+
+        </div>
+
+        <div class="container mx-auto row mt-3">
+
+            <div class="col-md-6 meeting_room_three">
+                <img src="./assets/img/setting4.JPG" style="object-fit: cover;" width="100%" height="100%" alt="setting4" />
+            </div>
+
+            <div class="col-md-6 mt-md-0 mt-3 meeting_room_four">
+                <img src="./assets/img/setting3.JPG" style="object-fit: cover;" width="100%" height="100%" alt="setting3" />
+            </div>
+
+        </div>
+
+        <div class="container mx-auto row mt-3">
+
+            <div class="col-md-6 meeting_room_five">
+                <img src="./assets/img/setting7.JPG" style="object-fit: cover;" alt="setting7" />
+            </div>
+
+            <div class="col-md-6 mt-md-0 mt-3 meeting_room_six">
+                <img src="./assets/img/setting1.JPG" style="object-fit: cover;" alt="setting1" />
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Meeting Room Section  -->
+
+
+    <!-- Restaurant Section  -->
+
+    <section class="container mt-5">
+
+        <div class="text-center mb-5">
+            <h3 class="rest_titles">Queen Sky View (Restaurant) & Queen Infinity Pool</h3>
+        </div>
+
+        <div class="container d-flex justify-content-between flex-wrap">
+
+            <div class="col-lg-4 col-12">
+
+                <p class="text-lg-start text-center">A Super friendly bar and restaurant exists at 7th floor of the Hotel Queen Mandalay.
+                Myanmar, Chinese European, Indian & Thai Cuisines are moderately priced and tantalizing
+                taste of good food will bring you back. You will never feel lonely at SKY View Bar as
+                we love chatting to our customers.
+                </p>
+
+                <h3 class="text-uppercase fw-bold">Our Services</h3>
+                <ul>
+                    <li class="mb-2">Maximum 150 seats for any party</li>
+                    <li class="mb-2">Excellent free (Wi-Fi)</li>
+                    <li class="mb-2">Buffet breakfast from 6:30AM to 9:30AM</li>
+                    <li class="mb-2">11:00AM to 11:00PM daily open</li>
+                    <li class="mb-2">24 hours room service</li>
+                    <li>Hot line Phone - 09 752378835, 09 943948000</li>
+                </ul>
+
+            </div>
+            
+            <div class="col-lg-8 col-12 ">
+                
+                <div class="rest_img_container">
+
+                    <div class="rest_img_one">
+                        <a href="./assets/img/bf.jpg" data-lightbox="restaurant" data-title="restaurant" >
+                            <img src="./assets/img/bf.jpg" class="img-fluid m-2 restaurant_img" style="object-fit: cover;" alt="restaurant" />
+                        </a>
+                        <a href="./assets/img/qsvin1.jpg" data-lightbox="restaurant" data-title="restaurant" >
+                            <img src="./assets/img/qsvin1.jpg" class="img-fluid m-2 restaurant_img" style="object-fit: cover;" alt="restaurant" />
+                        </a>
+                    </div>
+
+                    <div class="rest_img_two">
+                        <a href="./assets/img/qsvstage.jpg" data-lightbox="restaurant" data-title="restaurant" >
+                            <img src="./assets/img/qsvstage.jpg" class="img-fluid m-2 restaurant_img" style="object-fit: cover;" alt="restaurant" />
+                        </a>
+                        <a href="./assets/img/sagaing.jpg" data-lightbox="restaurant" data-title="restaurant" >
+                            <img src="./assets/img/sagaing.jpg" class="img-fluid m-2 restaurant_img" style="object-fit: cover;" alt="restaurant" />
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="container d-flex justify-content-between flex-wrap mt-5 pool_section">  
+            
+            <div class="col-lg-4 col-12">
+
+                <p class="text-lg-start text-center">You will be hard pressed to find a better place for relaxation
+                    and sundowners. Cooling down in our infinity pool is nothing short of spectacular. The water here 
+                    is as clear as the views are unforgettable. We are very proud of our rooftop, and we know that you
+                    will love it too. There is nothing quite like it Mandalay.
+                </p>
+
+                <h3 class="text-uppercase fw-bold">Our Services</h3>
+                <ul>
+                    <li class="mb-2">For more information & membership program @ Reception</li>
+                    <li class="mb-2">Opening Time- 6:00AM to 8:00PM</li>
+                </ul>
+
+            </div>
+
+            <div class="col-lg-8 col-12">
+                
+                <div class="rest_img_container">
+
+                    <div class="rest_img_one">
+                        <a href="./assets/img/poolgirl.jpg" data-lightbox="restaurant" data-title="restaurant" >
+                            <img src="./assets/img/poolgirl.jpg" class="img-fluid m-2" style="object-fit: cover;" alt="restaurant" />
+                        </a>
+                        <a href="./assets/img/poolgirl2.jpg" data-lightbox="restaurant" data-title="restaurant" >
+                            <img src="./assets/img/poolgirl2.jpg" class="img-fluid m-2" style="object-fit: cover;" alt="restaurant" />
+                        </a>
+                    </div>
+
+                    <div class="rest_img_two">
+                        <a href="./assets/img/pool1.jpg" data-lightbox="restaurant" data-title="restaurant" >
+                            <img src="./assets/img/pool1.jpg" class="img-fluid m-2" style="object-fit: cover;" alt="restaurant" />
+                        </a>
+                        <a href="./assets/img/pool2.jpg" data-lightbox="restaurant" data-title="restaurant" >
+                            <img src="./assets/img/pool2.jpg" class="img-fluid m-2 pool_img" style="object-fit: cover;" alt="restaurant" />
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Restaurant Section  -->
+
+
+    <script src="./app.js" type="text/javascript"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <script src="./jquery/jquery-3.7.1.min.js" type="text/javascript"></script>
+    <script src="./jquery-ui-1.13.2/jquery-ui.min.js" type="text/javascript"></script>
+    <script src="./lightbox2-2.11.4/dist/js/lightbox.min.js" type="text/javascript"></script>
+</body>
+</html>
